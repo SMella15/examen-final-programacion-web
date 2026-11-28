@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block titulo %}Examen final{% endblock %}
+
+{% block contenido %}
+<header class="cabecera">
+    <h1>Examen Final Programación Web</h1>
+    <p>Informática y Telecomunicaciones · IPLACEX</p>
+</header>
+
+<main>
+    <nav class="menu" aria-label="Ejercicios">
+        <a class="opcion opcion-compra" href="{{ url_for('ejercicio1') }}">Ejercicio 1</a>
+        <a class="opcion opcion-login" href="{{ url_for('ejercicio2') }}">Ejercicio 2</a>
+    </nav>
+</main>
+{% endblock %}

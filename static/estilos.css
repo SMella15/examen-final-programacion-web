@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 26px;
+}
+
+.cabecera {
+    padding: 18px 24px;
+    background-color: #4c4c4c;
+    color: white;
+}
+
+.cabecera h1 {
+    margin-bottom: 4px;
+}
+
+.cabecera p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 16px;
+    margin: 14vh auto 32px;
+}
+
+.opcion {
+    display: flex;
+    width: 150px;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.opcion-compra {
+    background-color: #b00eb0;
+    color: white;
+}
+
+.opcion-login {
+    background-color: #8bc820;
+    color: #1c2906;
+}
+
+.opcion:hover {
+    text-decoration: underline;
+}
+
+.tarjeta {
+    width: 92%;
+    max-width: 480px;
+    margin: 36px auto;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #d6d6d6;
+    border-radius: 5px;
+}
+
+.tarjeta h1,
+form {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 14px;
+    padding: 8px;
+    border: 1px solid #a0a0a0;
+    border-radius: 3px;
+    font: inherit;
+}
+
+button {
+    padding: 8px 18px;
+    background-color: #006ac6;
+    color: white;
+    border: 0;
+    border-radius: 3px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00569f;
+}
+
+.resultado,
+.mensaje {
+    margin-top: 18px;
+    padding: 10px 12px;
+    background-color: #f1f4f7;
+    overflow-wrap: anywhere;
+}
+
+.resultado p {
+    margin: 5px 0;
+}
+
+.error {
+    background-color: #fcecec;
+    color: #831c20;
+}
+
+.correcto {
+    background-color: #eaf4e8;
+    color: #215c2a;
+}
+
+.enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-top: 18px;
+}
+
+.enlaces a {
+    color: #175794;
+}

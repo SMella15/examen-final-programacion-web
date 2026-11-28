@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block titulo %}Comprobante de compra{% endblock %}
+
+{% block contenido %}
+<main class="tarjeta">
+    <h1>Comprobante de compra</h1>
+
+    {% if compra %}
+    <section class="resultado" aria-label="Detalle de la compra">
+        <p>Nombre del cliente: {{ compra.nombre }}</p>
+        <p>Edad: {{ compra.edad }}</p>
+        <p>Cantidad de tarros: {{ compra.cantidad }}</p>
+        <p>Total sin descuento: {{ compra.total }}</p>
+        <p>Descuento ({{ compra.porcentaje }} %): {{ compra.descuento }}</p>
+        <p><strong>Total a pagar: {{ compra.total_pagar }}</strong></p>
+    </section>
+    {% else %}
+    <p>Todavía no has calculado una compra.</p>
+    {% endif %}
+
+    <nav class="enlaces" aria-label="Navegación">
+        <a href="{{ url_for('ejercicio1') }}">Volver al cálculo</a>
+        <a href="{{ url_for('index') }}">Volver al menú</a>
+    </nav>
+</main>
+{% endblock %}
